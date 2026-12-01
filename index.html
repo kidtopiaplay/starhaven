@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="color-scheme" content="dark" />
+    <title>Starhaven</title>
+    <!-- Inline icon so the page requests nothing: a data URI is not an asset file. -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23060a18'/><circle cx='16' cy='16' r='4' fill='%23ffd76e'/><ellipse cx='16' cy='16' rx='11' ry='4.5' fill='none' stroke='%2340e0d0' stroke-width='2' transform='rotate(-20 16 16)'/></svg>"
+    />
+    <!-- The real styles are src/style.css; this only keeps the first frame dark. -->
+    <style>html, body { margin: 0; height: 100%; background: #03060d; }</style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
